@@ -3,6 +3,7 @@
 - það stýrir spennumagninu sem er hleypt er inn í Arduino-in.
 
 ### 2. Að hvaða leyti er gagnapinni 13 sérstakur í Arduino Uno?
+-Pinni 13: Þessi pinni er tengdur með innbyggðum LED, þegar pinni 13 er HIGH - LED er á og þegar pinni 13 er LOW, þá er slökkt á honum.
 
 ### 3. Hver er munurinn á digtial og analog input pinnum?
 - analog input pinnar eru mjög hægir, en segja þér nokkuð nákvæmlega hver spennan er á pinnanum.
