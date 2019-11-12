@@ -1,3 +1,4 @@
+## Spurningar
 ### 1. Hvað er þetta á Arduino og hlutverk þess?
 
 - það stýrir spennumagninu sem er hleypt er inn í Arduino-in.
@@ -12,3 +13,5 @@
 ### 4. Hjá sumum digital pinnum er tilda merki (~) fyrir PWM. Hvað er e. Pulse Width Modulation (PWM) og fyrir hvað er það notað?
 - PWM stendur fyrir Pulse width Modulation og það er einhver skonar aðferð sem stjórnar styrki. 
 PWM-ið sendur út "pulse" - analogWrite getur stýrt magnið af svo kallaða "pulse".
+
+---------------------------------------------------------------------------------------------------------------------------
