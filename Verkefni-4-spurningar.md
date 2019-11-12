@@ -9,3 +9,5 @@
 - digital input pinnar eru mjög hraðir, en þeir segja þér ekki spennuna nákvæmlega, bara hvort það sé hærra eða lægra en talan sem var sett inn í kóðan.
 
 ### 4. Hjá sumum digital pinnum er tilda merki (~) fyrir PWM. Hvað er e. Pulse Width Modulation (PWM) og fyrir hvað er það notað?
+- PWM stendur fyrir Pulse width Modulation og það er einhver skonar aðferð sem stjórnar styrki. 
+PWM-ið sendur út "pulse" - analogWrite getur stýrt magnið af svo kallaða "pulse".
