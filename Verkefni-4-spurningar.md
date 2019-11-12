@@ -1,4 +1,4 @@
-1. Hvað er þetta á Arduino og hlutverk þess?
+# 1. Hvað er þetta á Arduino og hlutverk þess?
 ## það stýrir spennumagninu sem er hleypt er inn í Arduino-in.
 
 2. Að hvaða leyti er gagnapinni 13 sérstakur í Arduino Uno?
